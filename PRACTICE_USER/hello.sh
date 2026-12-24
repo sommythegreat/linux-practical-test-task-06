@@ -1,0 +1,4 @@
+echo "HELLO LINUX WORLD!"
+date
+pwd
+echo "I AM GHOST, NICE MEETING YOU"
